@@ -61,7 +61,7 @@ body {
 }
 
 #page-header {
-    background-image: url("img/banner/b1.jpg");
+    background-image: url("../public/img/banner/b1.jpg");
     width: 100%;
     height: 45vh;
     justify-content: center;
@@ -208,7 +208,7 @@ p {
 }
 
 #hero {
-    background-image: url("img/hero4.png");
+    background-image: url("../public/img/hero4.png");
     height: 90vh;
     width: 100%;
     background-size: cover;
@@ -230,7 +230,7 @@ p {
 }
 
 #hero button {
-    background-image: url("img/button.png");
+    background-image: url("../public/img/button.png");
     background-color: transparent;
     background-repeat: no-repeat;
     color: #088178;
@@ -402,12 +402,12 @@ p {
 
 
 #page-header.blog-header {
-    background-image: url("img/banner/b19.jpg");
+    background-image: url("../public/img/banner/b19.jpg");
 }
 
 /*about */
 #page-header.about-header {
-    background-image: url("img/about/banner.png");
+    background-image: url("../public/img/about/banner.png");
 }
 
 #about-head img {
@@ -498,7 +498,7 @@ p {
     justify-content: center;
     align-items: center;
     text-align: center;
-    background-image: url("img/banner/b2.jpg");
+    background-image: url("../public/img/banner/b2.jpg");
     width: 100%;
     height: 40vh;
     background-size: cover;
@@ -563,7 +563,7 @@ button.white {
     justify-content: center;
     align-items: flex-start;
     text-align: center;
-    background-image: url("img/banner/b17.jpg");
+    background-image: url("../public/img/banner/b2.jpg");
     min-width: 500px;
     height: 40vh;
     background-size: cover;
@@ -574,7 +574,7 @@ button.white {
 }
 
 #sm-banner .banner-box2 {
-    background-image: url("img/banner/b10.jpg");
+    background-image: url("../public/img/banner/b10.jpg");
 
 }
 
@@ -619,7 +619,7 @@ button.white {
     justify-content: center;
     align-items: flex-start;
     text-align: center;
-    background-image: url("img/banner/b7.jpg");
+    background-image: url("../public/img/banner/b7.jpg");
     min-width: 30%;
     height: 30vh;
     background-size: cover;
@@ -653,12 +653,12 @@ button.white {
 }
 
 #banner3 .banner-box2 {
-    background-image: url("img/banner/b4.jpg");
+    background-image: url("../public/img/banner/b4.jpg");
 
 }
 
 #banner3 .banner-box3 {
-    background-image: url("img/banner/b18.jpg");
+    background-image: url("../public/img/banner/b18.jpg");
 
 }
 
@@ -667,7 +667,7 @@ button.white {
     justify-content: space-between;
     flex-wrap: wrap;
     align-items: center;
-    background-image: url("img/banner/b14.png");
+    background-image: url("../public/img/banner/b14.png");
     background-repeat: no-repeat;
     background-position: 20% 30%;
     background-color: #041e42;
@@ -1105,7 +1105,7 @@ footer .copyright {
     }
 
     #lg-bag {
-        display: none;
+        display: none !important;
     }
 
     #hero {
@@ -1392,14 +1392,105 @@ footer .copyright {
     width: 100%;
     padding: 30px;
 }
-    
-    
-    
-
-
-
-
-
-
-
 }
+    /* Signup Section */
+#signup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    padding: 4rem 2rem;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    margin: 2rem auto;
+    max-width: 1000px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+}
+
+/* Left Text */
+.signup-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.signup-text h4 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.signup-text p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Right Form */
+.signup-form {
+    flex: 1;
+    min-width: 250px;
+}
+
+.signup-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-form form input,select {
+    padding: 0.8rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.signup-form form input:focus {
+    border-color: #ff6f61;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255,111,97,0.4);
+}
+
+/* Button */
+.signup-form form button.normal {
+    background-color: #9fb1d5;
+    color: #fff;
+    font-size: 1rem;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.signup-form form button.normal:hover {
+    background-color: #ff4f3a;
+}
+
+/* Already have account text */
+.signup-form p {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.signup-form p a {
+    color: #ff6f61;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.signup-form p a:hover {
+    color: #ff4f3a;
+    text-decoration: underline;
+}
+
+/* Success/Error message */
+#message {
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+

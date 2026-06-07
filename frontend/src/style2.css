@@ -1,0 +1,137 @@
+.admin-container{
+    padding: 40px;
+    background: #f5f7fb;
+    min-height: 100vh;
+}
+
+.admin-header{
+    margin-bottom: 30px;
+}
+
+.admin-header h1{
+    font-size: 35px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.admin-header p{
+    color: gray;
+    font-size: 16px;
+}
+
+.table-container{
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    overflow-x: auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.user-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.user-table thead{
+    background: #088178;
+    color: white;
+}
+
+.user-table th{
+    padding: 18px;
+    text-align: left;
+    font-size: 15px;
+}
+
+.user-table td{
+    padding: 18px;
+    border-bottom: 1px solid #eaeaea;
+    font-size: 15px;
+}
+
+.user-table tbody tr{
+    transition: 0.3s;
+}
+
+.user-table tbody tr:hover{
+    background: #f9f9f9;
+}
+
+.user-info{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #088178;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.role{
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-role{
+    background: #d1fae5;
+    color: #047857;
+}
+
+.user-role{
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.update-btn{
+    border: none;
+    background: #088178;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.update-btn:hover{
+    background: #06665f;
+}
+
+.remove-btn{
+    border: none;
+    background: #ef4444;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.remove-btn:hover{
+    background: #dc2626;
+}
+
+.no-user{
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+    color: gray;
+}
+
+.status-msg{
+    margin-top: 20px;
+}
+
+.error-msg{
+    color: red;
+    margin-top: 20px;
+}
